@@ -16,6 +16,7 @@
     "typescript": "^5.9.3"
   },
   "resolutions": {
-    "postcss-selector-parser": "7.1.6"
+    "postcss-selector-parser": "7.1.6",
+    "tar": "^8.0.2"
   }
 }
