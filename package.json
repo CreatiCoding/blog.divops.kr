@@ -17,6 +17,6 @@
   },
   "resolutions": {
     "postcss-selector-parser": "7.1.8",
-    "tar": "^8.0.2"
+    "tar": "^8.1.9"
   }
 }
